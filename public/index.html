@@ -3,52 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jayesh Shop: shirts, hoodies, shoes and more</title>
+<title>Jayesh Shop: shirts, hoodies, jackets, shoes and more</title>
+<meta name="description" content="Everyday clothes, shoes and bags at honest prices. Free UK delivery over £25.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <a class="logo" href="#top"><b>Jayesh</b><span>Shop</span><i>.co.uk</i></a>
-  <div class="loc"><small>Deliver to</small><b>📍 Bristol</b></div>
-  <form class="search" id="search"><select id="scat" aria-label="Category"></select><input id="q" placeholder="Search Jayesh Shop" aria-label="Search"><button aria-label="Search">🔍</button></form>
-  <a class="acct" href="#about"><small>Hello, visitor</small><b>About Jayesh</b></a>
-  <a class="acct" href="#contact"><small>Need help?</small><b>Contact</b></a>
-  <button id="cartBtn" aria-label="Open basket"><em id="count">0</em><span>🛒</span><b>Basket</b></button>
+<header class="head" id="top">
+  <a class="logo" href="#top" aria-label="Jayesh Shop, back to top">
+    <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M3 26V14a11 11 0 0 1 22 0v12z" fill="#2646d9"/><path d="M10 26V15a4 4 0 0 1 8 0v11z" fill="#fff"/></svg>
+    <span>Jayesh Shop</span>
+  </a>
+  <nav class="nav" aria-label="Categories"><span id="navcats"></span><a href="#contact">Contact</a></nav>
+  <form class="search" id="search" role="search">
+    <select id="scat" aria-label="Category"></select>
+    <input id="q" placeholder="Search shop" aria-label="Search products" autocomplete="off">
+    <button aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+  </form>
+  <button id="cartBtn" aria-label="Open basket">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    <span>Basket</span><em id="count">0</em>
+  </button>
 </header>
-<nav class="sub"><span id="navcats"></span><a href="#about">About</a><a href="#contact">Contact</a><span class="deal">Free UK delivery over £25</span></nav>
-<section class="hero" id="top"><div id="slides"></div><button class="arr l" id="prev" aria-label="Previous">‹</button><button class="arr r" id="next" aria-label="Next">›</button></section>
+
+<section class="hero">
+  <div class="hero-in">
+    <div class="hero-tx">
+      <h1>Dress for the hills, the harbour and the rain.</h1>
+      <p>Shirts, hoodies, jackets, trousers, shoes and bags at honest prices. Free UK delivery over £25.</p>
+      <div class="cta"><button class="btn" data-c="Jackets">Shop jackets</button><button class="btn alt" data-c="All">See everything</button></div>
+    </div>
+    <div class="arches" id="arches"></div>
+  </div>
+</section>
+
 <main>
-  <div class="cats" id="cats"></div>
-  <section id="shop" class="panel">
-    <div class="bar"><span id="res"></span>
-      <label>Sort by <select id="sort"><option value="f">Featured</option><option value="a">Price: low to high</option><option value="d">Price: high to low</option><option value="r">Avg. customer review</option></select></label></div>
+  <section class="tiles">
+    <h2 class="sec">Shop by category</h2>
+    <div id="cats"></div>
+  </section>
+
+  <section id="shop">
+    <h2 class="sec" id="shopTitle">All products</h2>
+    <div class="bar">
+      <span id="res"></span>
+      <label>Sort by
+        <select id="sort"><option value="f">Featured</option><option value="a">Price: low to high</option><option value="d">Price: high to low</option><option value="r">Top rated</option></select>
+      </label>
+    </div>
     <div id="grid"></div>
   </section>
 
-  <section id="about" class="panel about">
-    <div class="av">JH</div>
+  <section id="contact" class="ct">
     <div>
-      <h2>About Jayesh Hiranandani</h2>
-      <p>I'm a Commerce graduate (B.Com, University of Mumbai, SGPI 8.46/10, no backlogs) now studying an MSc in Management at the University of Bristol (2026 to 2027). I combine customer-facing retail and team management experience with strong analytical skills in Excel, SQL and Power BI, and I use AI tools every day for data and development work.</p>
-      <p>This shop is one example: a Python (Flask) back end hosted on Vercel, built with AI-assisted coding. I'm looking for a full-time graduate role once my master's is finished.</p>
-      <h3>Experience</h3>
-      <ul class="tl">
-        <li><b>Shift Manager</b>, McDonald's, Bristol <small>(Oct 2026 to now)</small><br>Cash drawer and safe audits, staff scheduling, labour cost control and customer escalations.</li>
-        <li><b>Sales Manager</b>, Vardhan Electronics, Mumbai <small>(May to Aug 2026)</small><br>Advised customers on electronics, ran product demos, handled billing accuracy and stock checks.</li>
-        <li><b>Pharmacist Assistant (volunteer)</b>, Vaxin Point, Mumbai <small>(Apr to Aug 2021)</small><br>Reconciled vaccine inventory against system records and supported stock reporting.</li>
-      </ul>
-      <h3>Skills</h3>
-      <div class="chips"><span>Excel (Advanced)</span><span>SQL (Advanced)</span><span>Power BI (Advanced)</span><span>PowerPoint</span><span>Word</span><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Cursor</span><span>AI-assisted Python and HTML</span></div>
-      <h3>Languages</h3>
-      <div class="chips"><span>English (C1 IELTS)</span><span>Hindi</span><span>Marathi</span><span>Urdu</span><span>Sindhi</span></div>
-      <h3>Interests</h3>
-      <p>Business, management, leadership, international business, entrepreneurship, badminton, cricket, photo and video editing.</p>
-    </div>
-  </section>
-
-  <section id="contact" class="panel ct">
-    <div>
-      <h2>Contact Jayesh</h2>
+      <h2 class="sec">Contact Jayesh</h2>
       <p>Hiring, collaborating or just curious about how the site was built? Get in touch.</p>
       <h3>Email</h3><p><a href="mailto:jayeshhiranandani2005@gmail.com">jayeshhiranandani2005@gmail.com</a></p>
       <h3>Phone</h3><p><a href="tel:+447721035902">+44 7721 035902</a></p>
@@ -59,26 +69,35 @@
       <label>Your name<input id="cn" required></label>
       <label>Your email<input id="ce" type="email" required></label>
       <label>Message<textarea id="cm" rows="5" required></textarea></label>
-      <button class="yb">Send message</button>
-      <p><small>This opens your email app with the message ready to send.</small></p>
+      <button class="btn">Send message</button>
+      <p class="hint">This opens your email app with the message ready to send.</p>
     </form>
   </section>
 </main>
-<a class="totop" href="#top">Back to top</a>
+
 <footer>
-  <div><h4>Get to know us</h4><a href="#about">About Jayesh</a><a href="#contact">Contact</a></div>
-  <div><h4>Shop</h4><a data-c="Shirts">Shirts</a><a data-c="Hoodies">Hoodies</a><a data-c="Shoes">Shoes</a><a data-c="Accessories">Accessories</a></div>
-  <div><h4>Built with</h4><a>Python and Flask</a><a>Vercel</a><a>AI-assisted coding</a></div>
+  <div class="foot">
+    <div><h4>Jayesh Shop</h4><p>Everyday clothes, shoes and bags. Free UK delivery over £25.</p></div>
+    <div><h4>Shop</h4><div id="fcats"></div></div>
+    <div><h4>Help</h4><a href="#contact">Contact</a><a href="#top">Back to top</a></div>
+    <div><h4>Built with</h4><span>Python and Flask</span><span>Vercel</span><span>AI-assisted coding</span></div>
+  </div>
+  <div class="fine">© 2026 Jayesh Shop. A demo store: no real payments are taken and nothing is shipped.</div>
 </footer>
-<div class="fine">© 2026 Jayesh Shop. A demo store: no real payments are taken and nothing is shipped.</div>
+
+<dialog id="pd" aria-labelledby="pdName">
+  <button class="x" id="pdClose" aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="pd"><div class="pd-img" id="pdImg"></div><div class="pd-info" id="pdInfo"></div></div>
+</dialog>
+
 <div id="veil"></div>
 <aside id="drawer" aria-label="Basket">
-  <h2>Shopping Basket <button id="close" aria-label="Close basket">✕</button></h2>
+  <h2>Your basket <button id="close" aria-label="Close basket"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></h2>
   <div id="items"></div>
-  <div class="tot"><span id="sub">Subtotal (0 items):</span><b id="total">£0.00</b></div>
-  <button id="buy" class="yb ob">Proceed to checkout</button>
+  <div class="tot"><span id="sub">Subtotal (0 items)</span><b id="total">£0.00</b></div>
+  <button id="buy" class="btn">Check out</button>
 </aside>
-<div id="toast"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 <canvas id="confetti"></canvas>
 <script src="app.js"></script>
 </body>
