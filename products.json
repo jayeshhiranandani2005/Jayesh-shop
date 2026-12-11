@@ -1,0 +1,212 @@
+[
+ {
+  "id": 1,
+  "name": "Classic Crew Neck Cotton T-Shirt",
+  "cat": "Shirts",
+  "price": 14.99,
+  "was": 19.99,
+  "rating": 4.5,
+  "reviews": 2184,
+  "img": "photo-1521572163474-6864f9cf17ab",
+  "kw": "tshirt",
+  "art": "tee",
+  "c": "#e5e7eb",
+  "a": "#2563eb",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Best seller"
+ },
+ {
+  "id": 2,
+  "name": "Essential Slim Fit Tee",
+  "cat": "Shirts",
+  "price": 12.99,
+  "was": 0,
+  "rating": 4.3,
+  "reviews": 861,
+  "img": "photo-1576566588028-4147f3842f27",
+  "kw": "tshirt",
+  "art": "tee",
+  "c": "#1f2937",
+  "a": "#f59e0b",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": ""
+ },
+ {
+  "id": 3,
+  "name": "Weekend Relaxed Fit T-Shirt",
+  "cat": "Shirts",
+  "price": 17.5,
+  "was": 22.0,
+  "rating": 4.4,
+  "reviews": 1320,
+  "img": "photo-1583743814966-8936f5b7be1a",
+  "kw": "tshirt",
+  "art": "tee",
+  "c": "#f97316",
+  "a": "#fde047",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": ""
+ },
+ {
+  "id": 4,
+  "name": "Cloud Fleece Pullover Hoodie",
+  "cat": "Hoodies",
+  "price": 34.99,
+  "was": 44.99,
+  "rating": 4.6,
+  "reviews": 3127,
+  "img": "photo-1556821840-3a63f95609a7",
+  "kw": "hoodie",
+  "art": "hoodie",
+  "c": "#2563eb",
+  "a": "#e0f2fe",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Jayesh's Choice"
+ },
+ {
+  "id": 5,
+  "name": "Everyday Zip-Up Hoodie",
+  "cat": "Hoodies",
+  "price": 39.0,
+  "was": 0,
+  "rating": 4.5,
+  "reviews": 947,
+  "img": "photo-1620799140408-edc6dcb6d633",
+  "kw": "hoodie",
+  "art": "hoodie",
+  "c": "#16a34a",
+  "a": "#bbf7d0",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": ""
+ },
+ {
+  "id": 6,
+  "name": "AirGlide Running Trainers",
+  "cat": "Shoes",
+  "price": 59.99,
+  "was": 79.99,
+  "rating": 4.4,
+  "reviews": 5210,
+  "img": "photo-1542291026-7eec264c27ff",
+  "kw": "sneakers",
+  "art": "shoe",
+  "c": "#ef4444",
+  "a": "#ffffff",
+  "sizes": [
+   "UK 6",
+   "UK 7",
+   "UK 8",
+   "UK 9",
+   "UK 10",
+   "UK 11"
+  ],
+  "badge": "Limited deal"
+ },
+ {
+  "id": 7,
+  "name": "Court Classic Leather Trainers",
+  "cat": "Shoes",
+  "price": 49.5,
+  "was": 0,
+  "rating": 4.3,
+  "reviews": 1782,
+  "img": "photo-1549298916-b41d501d3772",
+  "kw": "sneakers",
+  "art": "shoe",
+  "c": "#0ea5e9",
+  "a": "#fde047",
+  "sizes": [
+   "UK 6",
+   "UK 7",
+   "UK 8",
+   "UK 9",
+   "UK 10",
+   "UK 11"
+  ],
+  "badge": ""
+ },
+ {
+  "id": 8,
+  "name": "Street High-Top Sneakers",
+  "cat": "Shoes",
+  "price": 64.0,
+  "was": 80.0,
+  "rating": 4.5,
+  "reviews": 633,
+  "img": "photo-1491553895911-0055eca6402d",
+  "kw": "sneakers",
+  "art": "shoe",
+  "c": "#f5f5f5",
+  "a": "#ef4444",
+  "sizes": [
+   "UK 6",
+   "UK 7",
+   "UK 8",
+   "UK 9",
+   "UK 10",
+   "UK 11"
+  ],
+  "badge": ""
+ },
+ {
+  "id": 9,
+  "name": "Street Snapback Cap",
+  "cat": "Accessories",
+  "price": 12.99,
+  "was": 0,
+  "rating": 4.2,
+  "reviews": 402,
+  "img": "photo-1588850561407-ed78c282e89b",
+  "kw": "cap",
+  "art": "cap",
+  "c": "#eab308",
+  "a": "#15803d",
+  "sizes": [
+   "One size"
+  ],
+  "badge": ""
+ },
+ {
+  "id": 10,
+  "name": "Everyday Commuter Backpack 25L",
+  "cat": "Accessories",
+  "price": 29.99,
+  "was": 39.99,
+  "rating": 4.7,
+  "reviews": 8841,
+  "img": "photo-1553062407-98eeb64c6a62",
+  "kw": "backpack",
+  "art": "bag",
+  "c": "#14b8a6",
+  "a": "#ffffff",
+  "sizes": [
+   "One size"
+  ],
+  "badge": "Best seller"
+ }
+]
